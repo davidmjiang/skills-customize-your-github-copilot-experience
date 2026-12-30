@@ -65,6 +65,13 @@
       "description": "Data analysis and statistical calculations using pandas and NumPy.",
       "path": "assignments/statistics-with-python",
       "dueDate": "2027-01-20"
+    },
+    {
+      "id": "python-data-structures",
+      "title": "Advanced Python Data Structures",
+      "description": "Lists, tuples, dictionaries, and sets with iteration and nested data structures.",
+      "path": "assignments/python-data-structures",
+      "dueDate": "2027-01-06"
     }
   ]
 }
